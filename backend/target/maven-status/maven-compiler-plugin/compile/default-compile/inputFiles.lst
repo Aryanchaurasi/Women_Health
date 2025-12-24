@@ -1,0 +1,15 @@
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/repository/UserRepository.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/security/JwtUtil.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/service/AzureOpenAIService.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/config/SecurityConfig.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/dto/AuthRequest.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/repository/DoctorRepository.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/SheCareApplication.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/security/JwtAuthenticationEntryPoint.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/controller/AIController.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/dto/AuthResponse.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/security/JwtAuthenticationFilter.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/entity/User.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/entity/Doctor.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/controller/AuthController.java
+/Users/aryan/Downloads/Women_Health/backend/src/main/java/com/shecare/service/AuthService.java
